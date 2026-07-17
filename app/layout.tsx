@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     description: siteConfig.description,
     images: [
       {
-        url: `${siteConfig.url}/og-image.jpg`,
+        url: `${siteConfig.url}/og-image.png`,
         width: 1200,
         height: 630,
         alt: `${siteConfig.name} - SEO & Web Development`,
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${siteConfig.name} — SEO & Web Development Agency in India`,
     description: siteConfig.description,
-    images: [`${siteConfig.url}/og-image.jpg`],
+    images: [`${siteConfig.url}/og-image.png`],
   },
   alternates: {
     canonical: siteConfig.url,
@@ -92,7 +92,7 @@ const jsonLd = {
   },
   areaServed: "IN",
   priceRange: "$$",
-  image: `${siteConfig.url}/og-image.jpg`,
+  image: `${siteConfig.url}/og-image.png`,
   sameAs: [siteConfig.social.instagram, siteConfig.social.linkedin, siteConfig.social.twitter],
 };
 
